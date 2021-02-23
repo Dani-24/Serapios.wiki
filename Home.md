@@ -1,5 +1,7 @@
 Welcome to the Serapios wiki!
 
+![Gif de prueba](https://images2.minutemediacdn.com/image/upload/c_fit,f_auto,fl_lossy,q_auto,w_728/v1555999902/shape/mentalfloss/construction_8.gif)
+
 (*Escribirlo en Inglés para que quede bonito)
 
 # Juego en desarrollo: Super Soukoban (1993)
