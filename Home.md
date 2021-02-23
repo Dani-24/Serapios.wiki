@@ -16,3 +16,8 @@ Hacer:
 + Pantalla de inicio 
 + 5 niveles del juego
 
+
+
+
+![imagen de peerry](https://i.pinimg.com/originals/9e/f3/df/9ef3df4cb69deec94e265d22aec18016.gif)
+
