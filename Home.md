@@ -8,3 +8,4 @@ Hacer:
 + Pantallas de carga
 + Pantalla de inicio 
 + 5 niveles del juego
+![imagen del juego](http://www.emulanium.com/images/snes/Super%20Soukoban.png)
