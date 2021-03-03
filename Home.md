@@ -22,4 +22,4 @@
 # Wiki Index:
 
 1.  > [Home](https://github.com/Dani-24/Serapios/wiki)
-2.  > [Desing](https://github.com/Dani-24/Serapios/wiki/Design)
+2.  > [Design](https://github.com/Dani-24/Serapios/wiki/Design)
