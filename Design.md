@@ -1,7 +1,9 @@
 # Index
-* 
-* 
-* 
+* [Gameplay](https://github.com/Dani-24/Serapios/wiki/Design#gameplay)
+* [Ingame History](https://github.com/Dani-24/Serapios/wiki/Design#ingame-history)
+* [Mechanics](https://github.com/Dani-24/Serapios/wiki/Design#mechanics)
+* [Screens](https://github.com/Dani-24/Serapios/wiki/Design#screens)
+* [Controls](https://github.com/Dani-24/Serapios/wiki/Design#controls)
 
 ## Gameplay
 
