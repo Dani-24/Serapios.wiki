@@ -1,1 +1,1 @@
-🍡 
+Hablar de la interfaz del juego y tal
