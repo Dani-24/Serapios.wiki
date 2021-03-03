@@ -7,6 +7,8 @@
 
 ## Ingame History
 
+## Mechanics
+
 ## Screens
 
 ### Initial Screen
