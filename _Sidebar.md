@@ -4,7 +4,7 @@
 
 1. [Design](https://github.com/Dani-24/Serapios/wiki/Design)
 
-1. [Game UI](https://github.com/Dani-24/Serapios/wiki/UI)
+1. [Game UI](https://github.com/Dani-24/Serapios/wiki/Game-UI)
 
 1. [Art](https://github.com/Dani-24/Serapios/wiki/Art)
 
