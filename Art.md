@@ -4,17 +4,19 @@
 * [Level Art](https://github.com/Dani-24/Serapios/wiki/Art#level-art)
 
 ## Concept Art
-* Cover page
+* Cover page (Logo juego / caja si hay)
 
-* Characters
+* Characters (personajes jugables, concept art, NO SPRITE)
 
 ## Sprites
+* Characters (poner sprites personajes jugables)
 
-## Level Art
 
-* Backgrounds
+### Level Art
 
-* Level 1
+* Backgrounds (fondos del juego)
+
+* Level 1 (sprites de elementos que pertenecen al nivel)
 
 * Level 2
 
