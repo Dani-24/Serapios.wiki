@@ -31,3 +31,5 @@
 
 5. Stage 5:
 (inserte elementos del nivel/sprites/etc)
+
+## Controls
