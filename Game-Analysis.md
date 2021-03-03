@@ -1,5 +1,5 @@
 #  Index:
-* [Genre]()
+* [Genre](https://github.com/Dani-24/Serapios/wiki/Game-Analysis#genre)
 * 
 * 
 
