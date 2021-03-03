@@ -2,7 +2,7 @@
 * [Gameplay](https://github.com/Dani-24/Serapios/wiki/Design#gameplay)
 * [Ingame History](https://github.com/Dani-24/Serapios/wiki/Design#ingame-history)
 * [Mechanics](https://github.com/Dani-24/Serapios/wiki/Design#mechanics)
-* [Screens](https://github.com/Dani-24/Serapios/wiki/Design#screens)
+* [Stages](https://github.com/Dani-24/Serapios/wiki/Design#stages)
 * [Controls](https://github.com/Dani-24/Serapios/wiki/Design#controls)
 
 ## Gameplay
@@ -11,13 +11,7 @@
 
 ## Mechanics
 
-## Screens
-
-### Initial Screen
-
-### Level selection
-
-### Levels
+## Stages
 
 1. Stage 1:
 (inserte elementos del nivel/sprites/etc)
