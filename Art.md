@@ -4,7 +4,7 @@
 * [Level Art](https://github.com/Dani-24/Serapios/wiki/Art#level-art)
 
 ## Concept Art
-* 
+* Cover page
 * 
 
 ## Sprites
