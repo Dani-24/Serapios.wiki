@@ -5,7 +5,7 @@
 
 ## Concept Art
 * Cover page
-* 
+* Characters
 
 ## Sprites
 
