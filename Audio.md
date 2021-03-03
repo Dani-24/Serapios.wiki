@@ -4,4 +4,6 @@
 
 ## Music
 
+* (poner archivos de audio .wav y .ogg de cada cosa)
+
 ## Effects
