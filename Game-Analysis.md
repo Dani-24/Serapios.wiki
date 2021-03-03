@@ -7,7 +7,7 @@
 (explicar genero juego)
 
 # History of the game
-(explicar historia del juego)
+(explicar historia del juego, aka juego, compañia etc)
 
 
 ### Soukoban games Family
@@ -16,4 +16,3 @@
 ### Similar Games
 (explicar algun que otro juego del estilo)
 
-# 
