@@ -1,7 +1,6 @@
 #  Index:
 * [Genre](https://github.com/Dani-24/Serapios/wiki/Game-Analysis#genre)
-* 
-* 
+* [History of the game](https://github.com/Dani-24/Serapios/wiki/Game-Analysis#history-of-the-game)
 
 # Genre
 (explicar genero juego)
