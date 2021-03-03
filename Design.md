@@ -7,6 +7,7 @@
 
 ## Gameplay
 
+
 ## Ingame History
 
 ## Mechanics
