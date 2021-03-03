@@ -7,7 +7,7 @@
 
 ## Serapios members:
 
-* t
+* Camaradas
 * 
 * 
 * 
