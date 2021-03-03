@@ -6,12 +6,22 @@
 * [Audio section](https://github.com/Dani-24/Serapios/wiki/External-Links#audio-section)
 
 ## Game analysis section
+*
+*
 
 ## Design section
+*
+*
 
 ## Game UI section
+*
+*
 
 ## Art section
+*
+*
 
 ## Audio section
+*
+*
 
