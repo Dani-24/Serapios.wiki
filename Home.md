@@ -21,9 +21,9 @@
 ***
 ## Wiki Index:
 
-1.  > [Home](https://github.com/Dani-24/Serapios/wiki)
-2.  > [Design](https://github.com/Dani-24/Serapios/wiki/Design)
-3.  > [Game analis](https://github.com/Dani-24/Serapios/wiki/Game-Analysis)
+1.  >[Home](https://github.com/Dani-24/Serapios/wiki)
+2.  >[Game analysis](https://github.com/Dani-24/Serapios/wiki/Game-Analysis)
+3.  >[Design](https://github.com/Dani-24/Serapios/wiki/Design)
 4.  >[Game UI](https://github.com/Dani-24/Serapios/wiki/Game-UI)
 5.  >[Art](https://github.com/Dani-24/Serapios/wiki/Art)
 6.  >[Audio](https://github.com/Dani-24/Serapios/wiki/Audio)
