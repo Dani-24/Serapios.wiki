@@ -7,6 +7,10 @@
 
 ## Gameplay
 
+The goal of the game is to go through the levels, 50 of them. Each level has a different difficulty than the rest, because there is a limit of steps the playable character can do, and also a counter of steps of the playable character, then the player can see how many steps she/he has done. The consist in doing different puzzles, which are different depending of the level. The player has to find the correct way of moving the boxes and put them above the pink spheres. 
+In conclusion, the player has to put all of the boxes above the spheres, but there is a specific way to move the boxes to win the level.
+
+![1rst level Super Soukoban 1993](https://lh3.googleusercontent.com/proxy/1pIxkzMAKZM58zS4vjbvJ-piS5wmzg5VyMiio2pwO28iaRL-kQh3Jkz27-J9qgRiLtT9ZzGtc-NH7cGq_7J_0CvdGJa8wTcPIshlwtUXxZ0qn1odNIzE4GcUunXH9w)
 
 ## Ingame History
 
