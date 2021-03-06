@@ -8,14 +8,16 @@
 ## Serapios members:
 
 * Dani Toledo Rodríguez 
-* חאווייר לופז מרטין
+* 
 * 
 * 
 * 
 
 
 ## Super Soukoban
-(describir juego)
+
+The current project in development, Super Soukoban, is a Puzzle videogame from Soukoban Saga, launched in Japan on 1993 for the Super Nintendo Entertainment System. 
+This game has 50 stages (Only 5 at our version) in which you will be put to the test under a limit of movements to move some boxes to the marked place. 
 
 
 ***
