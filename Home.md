@@ -7,11 +7,12 @@
 
    ## Serapios members:
 
-    * Dani Toledo Rodríguez 
-    * Xavier López Martín
-    * Laia Pachón Pérez
-    * Adrian Ramirez Perez
-    * 
+   * [Dani Toledo Rodríguez](https://github.com/Dani-24) 
+   * [Xavier López Martín](https://github.com/Xavierlm11)
+   * [Laia Pachón Pérez](https://github.com/laiapachon)
+   * [Adrian Ramirez Perez](https://github.com/AdriRamirez)
+   * 
+
 
 ***
 
