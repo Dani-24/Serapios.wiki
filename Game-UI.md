@@ -58,7 +58,7 @@ Then, once you have the stage selected, you can start playing the game and solve
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD1.png">
 </p>
 
-Super Soukoban HUD is super simple. That's because it's just a rectangle where you are allowed to see which stage you are playing, how many steps have you done and how many steps you can do at this stage.
+Super Soukoban HUD is super simplified. That's because it's just a rectangle where you are allowed to see which stage you are playing, how many steps have you done and how many steps you can do at this stage.
 
 
 ## UI Scheme
