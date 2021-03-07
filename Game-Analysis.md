@@ -28,7 +28,7 @@ There are similar games like Soukoban but also some games has minigames as sokob
 
 per example:
 
-* Minigame level of Wakfu(2012),an tactic turn-based MMORPG by [Ankama](https://www.ankama.com/en)
+* Minigame level of Wakfu(2012),an tactic turn-based [MMORPG](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) by [Ankama](https://www.ankama.com/en)
 
 Minigame on you need to move the boxes over the lighted squares to win each level.
 
@@ -36,7 +36,7 @@ Minigame on you need to move the boxes over the lighted squares to win each leve
 
 Video of the level [here](https://www.youtube.com/watch?v=dyKJkbj-PZI&ab_channel=BnKPuyol).
 
-* Cave on Pokemon Soulsilver & Heartgold(2009), an RPG by [Game Freak](https://www.gamefreak.co.jp/town/30th/en/) 
+* Cave on Pokemon Soulsilver & Heartgold(2009), an [RPG](https://es.wikipedia.org/wiki/Videojuego_de_rol) by [Game Freak](https://www.gamefreak.co.jp/town/30th/en/) 
 
 Quest of a NPC in which you need to move all the rocks in each hole to complete it.
 
