@@ -26,7 +26,7 @@ of movements to move some boxes to the marked place.
 ## Wiki Index:
 
 1.  >[Home](https://github.com/Dani-24/Serapios/wiki)
-2.  >[Game analysis](https://github.com/Dani-24/Serapios/wiki/Game-Analysis)
+2.  >[General analysis](https://github.com/Dani-24/Serapios/wiki/General-Analysis)
 3.  >[Design](https://github.com/Dani-24/Serapios/wiki/Design)
 4.  >[Game UI](https://github.com/Dani-24/Serapios/wiki/Game-UI)
 5.  >[Art](https://github.com/Dani-24/Serapios/wiki/Art)
