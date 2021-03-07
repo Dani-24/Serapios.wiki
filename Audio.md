@@ -4,7 +4,7 @@
 
 ## Music
 
-* Here is the [folder](https://github.com/Dani-24/Serapios/tree/main/Audio/Music) with all the game music. Download it to listen the music.
+Here is the [folder](https://github.com/Dani-24/Serapios/tree/main/Audio/Music) with all the game music. Download it to listen the music.
 
 | *Level*         | *Music*         | *Screenshot*  |
 | :-------------: |:-------------:| :-----:        |
@@ -18,7 +18,7 @@
 
 ## Effects
 
-* Here is the [folder](https://github.com/Dani-24/Serapios/tree/main/Audio/SFX) with the SFX.
+Here is the [folder](https://github.com/Dani-24/Serapios/tree/main/Audio/SFX) with the SFX. Download it to listen the SFX.
 
 ### Menu
 
