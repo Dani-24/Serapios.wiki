@@ -34,6 +34,8 @@ Minigame on you need to move the boxes over the lighted squares to win each leve
 
 ![wakfu](https://cdn.discordapp.com/attachments/793873010335416325/818102416939024384/unknown.png)
 
+Oficiial website [here](https://www.wakfu.com/es/prehome).
+
 Video of the level [here](https://www.youtube.com/watch?v=dyKJkbj-PZI&ab_channel=BnKPuyol).
 
 * Cave on Pokemon Soulsilver & Heartgold(2009), an [RPG](https://es.wikipedia.org/wiki/Videojuego_de_rol) by [Game Freak](https://www.gamefreak.co.jp/town/30th/en/) 
@@ -41,6 +43,9 @@ Video of the level [here](https://www.youtube.com/watch?v=dyKJkbj-PZI&ab_channel
 Quest of a NPC in which you need to move all the rocks in each hole to complete it.
 
 ![pokemon hertgold](https://cdn.discordapp.com/attachments/793873010335416325/818132467802177547/unknown.png)
+
+Oficial website of pokemon [here](https://www.pokemon.com/es/)
+
 Video of the level [here](https://www.youtube.com/watch?v=erqrS-e-piA&ab_channel=Hawlo).
 
 *  A Good Snowman Is Hard To Build (2010), a puzzle sokoban-like by [Alan Hazelden](https://www.draknek.org/) & [Benjamin Davis](https://benjamindav.is/)
