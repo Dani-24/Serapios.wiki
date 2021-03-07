@@ -51,7 +51,7 @@ The checkpoints in this game are the levels, passing a level is a checkpoint, so
 
 ## Stages Analysis
 
-#### Stage 1:
+#### STAGE 1:
 
 in the first level there are three boxes, three sphears, one per each box and a limit of 90 steps
 
@@ -63,7 +63,7 @@ in the first level there are three boxes, three sphears, one per each box and a 
 
 ![LEVEL 1](https://cdn.discordapp.com/attachments/793873010335416325/818136630312566784/unknown.png)
 
-#### Stage 2:
+#### STAGE 2:
 
 in the second level there are three boxes, three sphears, one per each box and a limit of 120 steps
 
@@ -75,7 +75,7 @@ in the second level there are three boxes, three sphears, one per each box and a
 
 ![LEVEL 2](https://cdn.discordapp.com/attachments/793873010335416325/818136795161034763/unknown.png)
 
-#### Stage 3:
+#### STAGE 3:
 
 in the third level there are five boxes, five sphears, one per each box and a limit of 50 steps
 
@@ -87,7 +87,7 @@ in the third level there are five boxes, five sphears, one per each box and a li
 
 ![LEVEL 3](https://cdn.discordapp.com/attachments/793873010335416325/818136921153863750/unknown.png)
 
-#### Stage 4:
+#### STAGE 4:
 
 in the fourth level there are four boxes, four sphears, one per each box and a limit of 140 steps
 
@@ -99,7 +99,7 @@ in the fourth level there are four boxes, four sphears, one per each box and a l
 
 ![LEVEL 4](https://cdn.discordapp.com/attachments/793873010335416325/818137033934897192/unknown.png)
 
-#### Stage 5:
+#### STAGE 5:
 
 in the fifth level there are three boxes, three sphears, one per each box and a limit of 65 steps
 
