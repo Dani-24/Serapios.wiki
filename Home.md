@@ -17,7 +17,7 @@
 ## Super Soukoban
 
 The current project in development, Super Soukoban, is a Puzzle videogame from Soukoban Saga, launched in Japan on 1993 for the Super Nintendo Entertainment System. 
-This game has 50 stages (Only 5 at our version) in which you will be put to the test under a limit of movements to move some boxes to the marked place. 
+This game has 100 stages (Only 5 at our version) in which you will be put to the test under a limit of movements to move some boxes to the marked place. 
 
 ![si](https://photos.wowroms.com/emulators-roms-logo/48/29697/420-420/Super+Soukoban+(Japan)-image.jpg)
 ***
