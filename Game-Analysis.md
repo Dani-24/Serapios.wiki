@@ -26,7 +26,7 @@ There is some examples:
 * Sokoban (1982), by Thinking rabbit.
 Plataform: NEC PC-8801mk2, NEC PC-8001mk2, FM-7, MZ-2000, NEC PC-6001mk2, Toshiba Pasopia 7
 
-![sokoban](http://3.bp.blogspot.com/-HfAsM321_qk/UE468-biGLI/AAAAAAAABNY/TFo1Hyx9CyY/s1600/01_sokoban1982fm-7_level_01.png)
+<img width="580" height="400" src="http://3.bp.blogspot.com/-HfAsM321_qk/UE468-biGLI/AAAAAAAABNY/TFo1Hyx9CyY/s1600/01_sokoban1982fm-7_level_01.png">
 
 
 
@@ -39,7 +39,7 @@ per example:
 
 Minigame on you need to move the boxes over the lighted squares to win each level.
 
-![wakfu](https://cdn.discordapp.com/attachments/793873010335416325/818102416939024384/unknown.png)
+<img width="860" height="500" src="https://cdn.discordapp.com/attachments/793873010335416325/818102416939024384/unknown.png">
 
 Oficiial website [here](https://www.wakfu.com/es/prehome).
 
