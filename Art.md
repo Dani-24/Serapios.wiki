@@ -2,9 +2,8 @@
  
 ![Super Soukoban](https://photos.wowroms.com/emulators-roms-logo/48/29697/420-420/Super+Soukoban+(Japan)-image.jpg)
 
-## Screenshoots
+## Sprite
 
-![Screenshoot 1](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623982-supersoukoban001.png)
+[*You can take a look to the sprites here:](https://github.com/Dani-24/Serapios/tree/main/Art/Spritesheets)
 
-![Screenshoot 2](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623983-supersoukoban002.png)
 
