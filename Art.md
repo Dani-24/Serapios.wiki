@@ -2,16 +2,9 @@
  
 ![Super Soukoban](https://photos.wowroms.com/emulators-roms-logo/48/29697/420-420/Super+Soukoban+(Japan)-image.jpg)
 
-### Art
+## Screenshoots
 
-Backgrounds (fondos del juego)
+[Screenshoot 1](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623982-supersoukoban001.png) 
 
-* Level 1 (sprites de elementos que pertenecen al nivel)
+[Screenshoot 2](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623983-supersoukoban002.png)
 
-* Level 2
-
-* Level 3
-
-* Level 4
-
-* Level 4
