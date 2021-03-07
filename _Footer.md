@@ -1,4 +1,4 @@
-> Go [up]() or return [Home]().
+> Go [up]() or return [Home](https://github.com/Dani-24/Serapios/wiki).
 
 > As Serapios, we don't own any of the images or information from this Wiki. All related content with Super Soukoban is property of Thinking Rabbit and Square/Squaresoft.
 
