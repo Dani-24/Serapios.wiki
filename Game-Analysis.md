@@ -24,9 +24,10 @@ Super soukoban is an arcade puzzle game, that consist on using the logic to win 
 **Controller Response:** 16 ms
 
 ![motherboard](https://www.fullyretro.com/images/items/96937579-item-main-SNES-REPMOTHB-A-1.jpg) 
+
 _Motherboard of SNES._
 
-![mando](https://www.arcadexpress.com/162-large_default/mando-snes-super-nintendo-conector-original.jpg)
+<img width="450" height="300" src="mando-snes-super-nintendo-conector-original.jpg">
 
 ## History of the game
 The game was created by the studio Thinking Rabbit for SNES(Super Nintendo Entertainment System) published by Pack-in-video co.,Ltd on 1993. But the original game was released in 1982 for personal computer. 
