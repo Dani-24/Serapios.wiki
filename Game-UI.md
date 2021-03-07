@@ -26,7 +26,9 @@ Then we see the main menu of Super Soukoban, where the game allows you to choose
 
 ### Stage selection screen
 
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_1selectlvl.PNG">
+<img align="center" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_1selectlvl.PNG">
+
+Ah perf
 
 ### Ingame screen
 
