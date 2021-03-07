@@ -8,7 +8,7 @@
 ## Serapios members:
 
 * Dani Toledo Rodríguez 
-* 
+* Laia Pachón Pérez
 * 
 * 
 * 
