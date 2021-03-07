@@ -32,6 +32,7 @@ At the stage selection screen the game allows you to choose among 50 stages for 
 
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_2selectlvl.PNG">
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_2selectlvl.PNG">
+
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_2selectlvl.PNG">
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_2selectlvl.PNG">
 
@@ -42,9 +43,9 @@ At the stage selection screen the game allows you to choose among 50 stages for 
 
 ## HUD
 
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD1.png">
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD2.png">
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD3.png">
+<img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD1.png">
+<img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD2.png">
+<img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD3.png">
 
 ## UI Scheme
 <img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/10_UI_MAP.jpg">
