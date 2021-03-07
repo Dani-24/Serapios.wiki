@@ -75,5 +75,5 @@ Super Soukoban HUD is super simplified. That's because it's just a rectangle whe
 
 ## UI Scheme
 
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/10_UI_MAP.jpg">
+<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/UI_MAP.jpg">
 
