@@ -8,26 +8,25 @@ Super soukoban is an arcade puzzle game, that consist on using the logic to win 
  
 ## Technical profile
 
-CPU	65816 16-bit (2.68 / 3.58 Mhz) Picture Processing Unit
+**Processor:** Ricoh 5A22 , based on the 16-bit WDC W65C816 processor.4647
+**CPU:** 65816 16-bit (2.68 / 3.58 Mhz) Picture Processing Unit
+**RAM:** 1 Mbit (128 Kbyte)
+**Video RAM:** 0.5Mb(64 Kbyte)
+**Audio RAM:** 512 Kb (64 KB)46​47​ 
+**Cart Size:** 2Mb - 48Mb
+**Colours:** 32,768 colours, 256 at once
+**Max Resolution:** 512 x 448
+**Sprites:** 128 max sprites at once
+**Max sprite size:** 64 x 64 
+**Video Output:** PAL version outputs RF, RGB and S-Video.
+**Sound:** 8-bit Sony SPC700, 8 channels
+**Features:** 2 controller ports, Ext. port, Mode 7, DSP chips on certain carts
+**Controller Response:** 16 ms
 
-System RAM	1Mb
+![motherboard](https://www.fullyretro.com/images/items/96937579-item-main-SNES-REPMOTHB-A-1.jpg) 
+_Motherboard of SNES._
 
-Video RAM	0.5Mb
-
-Cart Size	2Mb - 48Mb
-
-Max Resolution	512 x 448
-
-Colours	32,768 colours, 256 at once
-
-Sprites	128 max sprites at once, 64 x 64 max sprite size
-
-Video Output	PAL version outputs RF, RGB and S-Video.
-
-Sound	8-bit Sony SPC700, 8 channels
-
-Features	2 controller ports, Ext. port, Mode 7, DSP chips on certain carts
-
+https://www.arcadexpress.com/162-large_default/mando-snes-super-nintendo-conector-original.jpg
 
 ## History of the game
 The game was created by the studio Thinking Rabbit for SNES(Super Nintendo Entertainment System) published by Pack-in-video co.,Ltd on 1993. But the original game was released in 1982 for personal computer. 
@@ -56,7 +55,6 @@ Plataform: SNES.
 
 <img width="300" height="500" src="https://www.otakufreaks.com/wp-content/uploads/2019/01/power-soukoban-de-super-nintendo-traducido-al-espanol-castellano.jpg">
 <img width="500" height="300" src="https://cdn.gamephd.com/wp-content/uploads/2018/10/Power-Soukoban-Japan-770x472.jpeg">
-
 
 
 * Everyone's sokoban
