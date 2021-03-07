@@ -1,7 +1,4 @@
-# Index
-* [Game analysis section](https://github.com/Dani-24/Serapios/wiki/External-Links#game-analysis-section)
 
-## Game analysis section
 * [Magazine: Games of SNES](https://bonusstagemagazine.files.wordpress.com/2018/12/extra-3.pdf)
 
 * [Oficial Website](https://www.sokoban.jp/greeting.html)
