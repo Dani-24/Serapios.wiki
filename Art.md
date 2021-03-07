@@ -4,15 +4,10 @@
 * [Level Art](https://github.com/Dani-24/Serapios/wiki/Art#level-art)
 
 ## Concept Art
-* Cover page (Logo juego / caja si hay)
+* Cover page 
+![Super Soukoban](https://photos.wowroms.com/emulators-roms-logo/48/29697/420-420/Super+Soukoban+(Japan)-image.jpg)
 
-* Characters (personajes jugables, concept art, NO SPRITE)
-
-## Sprites
-* Characters (poner sprites personajes jugables)
-
-
-### Level Art
+### Art
 
 * Backgrounds (fondos del juego)
 
