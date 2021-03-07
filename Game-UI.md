@@ -1,5 +1,3 @@
-(En esta parte se explican las diferentes pantallas del juego, como pasas del menu a un nivel, que pasa si pierdes o ganas, etc)
-
 # Index
 * [Workflow](https://github.com/Dani-24/Serapios/wiki/Game-UI#workflow)
   * [Initial Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#initial-screen)
@@ -13,9 +11,18 @@
 
 ### Initial Screen
 
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/0_initialLogo.PNG">
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/1_cinematica.PNG">
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/2_start_menu.PNG">
+<img align="left" width="275" height="150" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/0_initialLogo.PNG">
+
+The game starts with the Pack-In-Video logo (distributor enterprise) and then it follows a cinematic about the lore of the game, 
+where the game tells you why the main characters wants to work and all the related stuff.
+
+Then we see the main menu of Super Soukoban, where the game allows you to choose what do you want to do.
+
+<img width="400" height="300" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/1_cinematica.PNG">
+
+<img align="right" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/2_start_menu.PNG">
+
+***
 
 ### Stage selection screen
 
