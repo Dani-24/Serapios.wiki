@@ -6,6 +6,9 @@
   * [Stage Selection Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#stage-selection-screen)
   * [Ingame Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#ingame-screen)
 
+* [HUD](https://github.com/Dani-24/Serapios/wiki/Game-UI#hud)
+* [UI Scheme](https://github.com/Dani-24/Serapios/wiki/Game-UI#ui-scheme)
+
 ## Workflow
 
 ### Initial Screen
@@ -14,4 +17,8 @@ At the moment when the player enters the game, the first it can see
 ### Stage selection screen
 
 ### Ingame screen
+
+## HUD
+
+## UI Scheme
 
