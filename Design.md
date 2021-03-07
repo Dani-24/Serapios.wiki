@@ -7,7 +7,7 @@
 
 ## Gameplay
 
-The goal of the game is to go through the levels, 50 of them. Each level has a different difficulty than the rest, because there is a limit of steps the playable character can do, and also a counter of steps of the playable character, then the player can see how many steps she/he has done. The consist in doing different puzzles, which are different depending of the level. The player has to find the correct way of moving the boxes and put them above the pink spheres. 
+The goal of the game is to go through the levels, 250 of them. Each level has a different difficulty than the rest, because there is a limit of steps the playable character can do, and also a counter of steps of the playable character, then the player can see how many steps she/he has done. The consist in doing different puzzles, which are different depending of the level. The player has to find the correct way of moving the boxes and put them above the pink spheres. 
 In conclusion, the player has to put all of the boxes above the spheres, but there is a specific way to move the boxes to win the level.
 
 ![1rst level Super Soukoban 1993](https://lh3.googleusercontent.com/proxy/1pIxkzMAKZM58zS4vjbvJ-piS5wmzg5VyMiio2pwO28iaRL-kQh3Jkz27-J9qgRiLtT9ZzGtc-NH7cGq_7J_0CvdGJa8wTcPIshlwtUXxZ0qn1odNIzE4GcUunXH9w)
@@ -49,10 +49,16 @@ The checkpoints in this game are the levels, passing a level is a checkpoint, so
 
 
 
-## Stages
+## Stages Analysis
 
 1. Stage 1:
-(inserte elementos del nivel/sprites/etc)
+in the first level there are three boxes, three sphears, one per each box and a limit of 90 steps
+|Sprites|Description|
+| ------------- | ------------- |
+| ![box](https://cdn.discordapp.com/attachments/818140279147724820/818141207666491402/Sin_titulo-1.gif)  |   |
+| Contenido de la celda  | Contenido de la celda  |
+
+![LEVEL 1](https://cdn.discordapp.com/attachments/793873010335416325/818136630312566784/unknown.png)
 
 2. Stage 2:
 (inserte elementos del nivel/sprites/etc)
@@ -67,3 +73,7 @@ The checkpoints in this game are the levels, passing a level is a checkpoint, so
 (inserte elementos del nivel/sprites/etc)
 
 ## Controls
+The controls of the console are the 4 arrows on the left part of the controller, to move the character and choosing the level.. Also controllers L and R to move the page of levels, R to move to Right and L to move to Left.
+On the keyboard are used the arrows for the 4 direction, x-d-c-v are the (Y-X-B-A) on the original controller, and finally SPACE on the keyboard to start the game on the controller, ENTER on the keyboard to select on the controller, A on the keyboard is L on the controller, and S on the keyboard is R on the controller
+
+![consola SNES](https://images-na.ssl-images-amazon.com/images/I/61ETCD0fORL._AC_SL1200_.jpg)
