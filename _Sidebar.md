@@ -1,6 +1,6 @@
 1. [Home](https://github.com/Dani-24/Serapios/wiki)
 
-1. [Game Analysis](https://github.com/Dani-24/Serapios/wiki/Game-Analysis)
+1. [General Analysis](https://github.com/Dani-24/Serapios/wiki/General-Analysis)
 
 1. [Design](https://github.com/Dani-24/Serapios/wiki/Design)
 
