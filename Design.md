@@ -10,7 +10,7 @@
 The goal of the game is to go through the levels, 250 of them. Each level has a different difficulty than the rest, because there is a limit of steps the playable character can do, and also a counter of steps of the playable character, then the player can see how many steps she/he has done. The consist in doing different puzzles, which are different depending of the level. The player has to find the correct way of moving the boxes and put them above the pink spheres. 
 In conclusion, the player has to put all of the boxes above the spheres, but there is a specific way to move the boxes to win the level.
 
-![1rst level Super Soukoban 1993](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.giantbomb.com%2Fsuper-soukoban%2F3030-46088%2Fimages%2F%3Ftag%3DAll%2520Images&psig=AOvVaw3wikny9oKgKvFQoXbdG_Qj&ust=1615224530060000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPjDg7Tanu8CFQAAAAAdAAAAABAD)
+
 
 ## Ingame History
 
@@ -22,7 +22,7 @@ Finally, there is another animation in which there is the girl and the blue car,
 
 
 ![super soukoban animation 1](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623982-supersoukoban001.png)
-![super soukoban animation2](https://lh3.googleusercontent.com/proxy/dfGfgS0mNpOCxakmiW4xlUcWTbJo45A8EQdeUMl5rkrUvyVRw8_WO6XKg9LC2gZ9s6rpzF5tkSmxumoir9CP2AkKFNTrQwuhcskyEA5OjQpr14WV8IY2I5GyBjW01qyb-0cJ-Q)
+
 
 ## Mechanics
 
@@ -51,7 +51,7 @@ The checkpoints in this game are the levels, passing a level is a checkpoint, so
 
 ## Stages Analysis
 
-1. Stage 1:
+#### Stage 1:
 
 in the first level there are three boxes, three sphears, one per each box and a limit of 90 steps
 
@@ -63,7 +63,7 @@ in the first level there are three boxes, three sphears, one per each box and a 
 
 ![LEVEL 1](https://cdn.discordapp.com/attachments/793873010335416325/818136630312566784/unknown.png)
 
-2. Stage 2:
+#### Stage 2:
 
 in the second level there are three boxes, three sphears, one per each box and a limit of 120 steps
 
@@ -75,7 +75,7 @@ in the second level there are three boxes, three sphears, one per each box and a
 
 ![LEVEL 2](https://cdn.discordapp.com/attachments/793873010335416325/818136795161034763/unknown.png)
 
-3. Stage 3:
+#### Stage 3:
 
 in the third level there are five boxes, five sphears, one per each box and a limit of 50 steps
 
@@ -87,7 +87,7 @@ in the third level there are five boxes, five sphears, one per each box and a li
 
 ![LEVEL 3](https://cdn.discordapp.com/attachments/793873010335416325/818136921153863750/unknown.png)
 
-4. Stage 4:
+#### Stage 4:
 
 in the fourth level there are four boxes, four sphears, one per each box and a limit of 140 steps
 
@@ -99,7 +99,7 @@ in the fourth level there are four boxes, four sphears, one per each box and a l
 
 ![LEVEL 4](https://cdn.discordapp.com/attachments/793873010335416325/818137033934897192/unknown.png)
 
-5. Stage 5:
+#### Stage 5:
 
 in the fifth level there are three boxes, three sphears, one per each box and a limit of 65 steps
 
