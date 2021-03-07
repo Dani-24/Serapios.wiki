@@ -38,7 +38,9 @@ At the stage selection screen the game allows you to choose among 50 stages for 
 
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_2selectlvl.PNG">
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_2selectlvl.PNG">
+
 ***
+
 ### Ingame screen
 
 Then, once you have the stage selected, you can start playing the game and solve the correspondent puzzle. Complete it without surpassing the step limit to win the stage.
