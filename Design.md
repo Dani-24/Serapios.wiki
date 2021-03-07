@@ -55,7 +55,7 @@ The checkpoints in this game are the levels, passing a level is a checkpoint, so
 in the first level there are three boxes, three sphears, one per each box and a limit of 90 steps
 |Sprites|Description|
 | ------------- | ------------- |
-| ![box](https://cdn.discordapp.com/attachments/818140279147724820/818141207666491402/Sin_titulo-1.gif)  |   |
+| ![box](https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif)  |   |
 | Contenido de la celda  | Contenido de la celda  |
 
 ![LEVEL 1](https://cdn.discordapp.com/attachments/793873010335416325/818136630312566784/unknown.png)
