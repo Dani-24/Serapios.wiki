@@ -73,7 +73,7 @@ Plataform: SNES.
 <img width="500" height="300" src="https://cdn.gamephd.com/wp-content/uploads/2018/10/Power-Soukoban-Japan-770x472.jpeg">
 
 
-* Everyone's sokoban
+* Everyone's sokoban(2019), by [Unbalanced Corporation](https://www.unbalance.co.jp/)
 
 Plataform: Nintendo Switch, PS4.
 
