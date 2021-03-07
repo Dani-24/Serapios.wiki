@@ -4,7 +4,7 @@
 
 ## Music
 
-* (poner archivos de audio .wav y .ogg de cada cosa)
+* Here is the [folder](https://github.com/Dani-24/Serapios/tree/main/Audio/Music) with all the game music. Download it to listen the music.
 
 | *Level*         | *Music*         | *Screenshot*  |
 | :-------------: |:-------------:| :-----:        |
