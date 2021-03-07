@@ -21,4 +21,5 @@ At the moment when the player enters the game, the first it can see
 ## HUD
 
 ## UI Scheme
-<img width="1000" height="600" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/10_UI_MAP.jpg">
+|<img width="1000" height="600" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/10_UI_MAP.jpg">|
+| :-------------: |
