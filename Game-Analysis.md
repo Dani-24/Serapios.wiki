@@ -24,7 +24,7 @@ This type of puzzle game it was popular on Japan but not much in other countries
 (explicar juegos de la familia soukoban)
 
 ### Similar Games
-There are similar games like Soukoban but also some games has minigemes as sokoban or based on it.
+There are similar games like Soukoban but also some games has minigemes as sokoban or based on it,
 
 per example:
 
