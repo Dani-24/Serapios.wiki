@@ -28,8 +28,10 @@ There are similar games like Soukoban but also some games has minigemes as sokob
 
 per example:
 
-Minigame level of Wakfu(2012),an tactic turn-based MMORPG by Nankama 
+Minigame level of Wakfu(2012),an tactic turn-based MMORPG by [Ankama](https://www.ankama.com/en)
 
 ![wakfu](https://cdn.discordapp.com/attachments/793873010335416325/818102416939024384/unknown.png)
+
+Video of the level [here](https://www.youtube.com/watch?v=dyKJkbj-PZI&ab_channel=BnKPuyol).
 
 ***
