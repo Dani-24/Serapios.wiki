@@ -20,7 +20,7 @@ Then we see the main menu of Super Soukoban, where the game allows you to choose
 
 <img width="500" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/1_cinematica.PNG">
 
-<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/2_start_menu.PNG">
+<img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/2_start_menu.PNG">
 
 ***
 
