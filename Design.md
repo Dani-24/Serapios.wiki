@@ -58,7 +58,7 @@ in the first level there are three boxes, three sphears, one per each box and a 
 | --- | --- |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
-| <img width="50" height="50" src=""> | The playable character which can move to all the 4 directions and pull the boxes. |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818171187745783819/muneco2.gif"> | The playable character which can move to all the 4 directions and pull the boxes. |
 ![LEVEL 1](https://cdn.discordapp.com/attachments/793873010335416325/818136630312566784/unknown.png)
 
 2. Stage 2:
