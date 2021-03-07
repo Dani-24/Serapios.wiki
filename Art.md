@@ -4,6 +4,6 @@
 
 ## Sprite
 
-[*You can take a look to the sprites here:](https://github.com/Dani-24/Serapios/tree/main/Art/Spritesheets)
+[You can take a look to the sprites here:](https://github.com/Dani-24/Serapios/tree/main/Art/Spritesheets)
 
 
