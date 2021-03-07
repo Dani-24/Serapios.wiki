@@ -10,7 +10,7 @@
 The goal of the game is to go through the levels, 250 of them. Each level has a different difficulty than the rest, because there is a limit of steps the playable character can do, and also a counter of steps of the playable character, then the player can see how many steps she/he has done. The consist in doing different puzzles, which are different depending of the level. The player has to find the correct way of moving the boxes and put them above the pink spheres. 
 In conclusion, the player has to put all of the boxes above the spheres, but there is a specific way to move the boxes to win the level.
 
-![1rst level Super Soukoban 1993](https://lh3.googleusercontent.com/proxy/1pIxkzMAKZM58zS4vjbvJ-piS5wmzg5VyMiio2pwO28iaRL-kQh3Jkz27-J9qgRiLtT9ZzGtc-NH7cGq_7J_0CvdGJa8wTcPIshlwtUXxZ0qn1odNIzE4GcUunXH9w)
+![1rst level Super Soukoban 1993](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.giantbomb.com%2Fsuper-soukoban%2F3030-46088%2Fimages%2F%3Ftag%3DAll%2520Images&psig=AOvVaw3wikny9oKgKvFQoXbdG_Qj&ust=1615224530060000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPjDg7Tanu8CFQAAAAAdAAAAABAD)
 
 ## Ingame History
 
@@ -52,6 +52,7 @@ The checkpoints in this game are the levels, passing a level is a checkpoint, so
 ## Stages Analysis
 
 1. Stage 1:
+
 in the first level there are three boxes, three sphears, one per each box and a limit of 90 steps
 
 | Comando | Description |
@@ -59,19 +60,57 @@ in the first level there are three boxes, three sphears, one per each box and a 
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818171187745783819/muneco2.gif"> | The playable character which can move to all the 4 directions and pull the boxes. |
+
 ![LEVEL 1](https://cdn.discordapp.com/attachments/793873010335416325/818136630312566784/unknown.png)
 
 2. Stage 2:
-(inserte elementos del nivel/sprites/etc)
+
+in the second level there are three boxes, three sphears, one per each box and a limit of 120 steps
+
+| Comando | Description |
+| --- | --- |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818171187745783819/muneco2.gif"> | The playable character which can move to all the 4 directions and pull the boxes. |
+
+![LEVEL 2](https://cdn.discordapp.com/attachments/793873010335416325/818136795161034763/unknown.png)
 
 3. Stage 3:
-(inserte elementos del nivel/sprites/etc)
+
+in the third level there are five boxes, five sphears, one per each box and a limit of 50 steps
+
+| Comando | Description |
+| --- | --- |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818171187745783819/muneco2.gif"> | The playable character which can move to all the 4 directions and pull the boxes. |
+
+![LEVEL 3](https://cdn.discordapp.com/attachments/793873010335416325/818136921153863750/unknown.png)
 
 4. Stage 4:
-(inserte elementos del nivel/sprites/etc)
+
+in the fourth level there are four boxes, four sphears, one per each box and a limit of 140 steps
+
+| Comando | Description |
+| --- | --- |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818171187745783819/muneco2.gif"> | The playable character which can move to all the 4 directions and pull the boxes. |
+
+![LEVEL 4](https://cdn.discordapp.com/attachments/793873010335416325/818137033934897192/unknown.png)
 
 5. Stage 5:
-(inserte elementos del nivel/sprites/etc)
+
+in the fifth level there are three boxes, three sphears, one per each box and a limit of 65 steps
+
+| Comando | Description |
+| --- | --- |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
+| <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818171187745783819/muneco2.gif"> | The playable character which can move to all the 4 directions and pull the boxes. |
+
+![LEVEL 4](https://cdn.discordapp.com/attachments/793873010335416325/818137139942260766/unknown.png)
+
 
 ## Controls
 The controls of the console are the 4 arrows on the left part of the controller, to move the character and choosing the level.. Also controllers L and R to move the page of levels, R to move to Right and L to move to Left.
