@@ -21,6 +21,13 @@
 * Here is the [folder](https://github.com/Dani-24/Serapios/tree/main/Audio/SFX) with the SFX.
 
 ### Menu
+
 + [Sound_1](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Menu1.wav) *When moving on the menu*
 + [Sound_2](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Menu2.wav) *When pressing an option on the menu*
-+ [Sound_3](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Menu3.wav) *When pressing the pause menu in game*
++ [Sound_3](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/LevelMenu_Init.wav) *When entering the level menu (sound before the loop music)*
+
+### In Game
+
++ [Pause](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Menu3.wav) *When pressing the pause menu in game*
++ [Lost](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Lost_Sound.wav) *When failing a level*
++[Win](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Win_Sound_Init.wav) *When winning a level (sound before the loop music)* 
