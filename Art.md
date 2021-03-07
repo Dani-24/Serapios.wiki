@@ -4,7 +4,7 @@
 
 ## Sprites and cinematics
 
-You can take a look to the sprites [here:](https://github.com/Dani-24/Serapios/tree/main/Art/Spritesheets)
+You can take a look to the sprites [here](https://github.com/Dani-24/Serapios/tree/main/Art/Spritesheets)
 
 Or check the cinematics and transitions of the game [here](https://github.com/Dani-24/Serapios/blob/main/Cinematics.rar)
 
