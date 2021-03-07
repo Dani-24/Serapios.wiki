@@ -14,12 +14,23 @@
 ### Initial Screen
 
 <img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/0_initialLogo.PNG">
+<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/1_cinematica.PNG">
+<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/2_start_menu.PNG">
 
 ### Stage selection screen
 
+<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_1selectlvl.PNG">
+
 ### Ingame screen
 
+<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/4_1.png">
+
+
 ## HUD
+
+<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD1.png">
+<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD2.png">
+<img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD3.png">
 
 ## UI Scheme
 <img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/10_UI_MAP.jpg">
