@@ -3,7 +3,7 @@
   * [Initial Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#initial-screen)
   * [Stage Selection Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#stage-selection-screen)
   * [Ingame Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#ingame-screen)
-  * [Menus](https://github.com/Dani-24/Serapios/wiki/Game-UI#menus)
+  * [Ingame Menus](https://github.com/Dani-24/Serapios/wiki/Game-UI#ingame-menus)
 
 * [HUD](https://github.com/Dani-24/Serapios/wiki/Game-UI#hud)
 * [UI Scheme](https://github.com/Dani-24/Serapios/wiki/Game-UI#ui-scheme)
@@ -50,11 +50,17 @@ Then, once you have the stage selected, you can start playing the game and solve
 
 ***
 
-## Menus
+## Ingame Menus
 
-
+<p align="center">
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD2.png">
+</p>
+
+Super Soukoban ingame menu has differents options. The first, allows you to resume the game and continue playing the stage; the second option shows you some information about the stage and the third option is a reset button that restarts the stage. The last option allows you to go back to the level selection.
+
+<p align="center">
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD3.png">
+</p>
 
 ***
 
@@ -68,4 +74,6 @@ Super Soukoban HUD is super simplified. That's because it's just a rectangle whe
 
 
 ## UI Scheme
+
 <img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/10_UI_MAP.jpg">
+
