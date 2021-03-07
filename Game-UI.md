@@ -18,7 +18,7 @@ where the game tells you why the main characters wants to work and all the relat
 
 Then we see the main menu of Super Soukoban, where the game allows you to choose what do you want to do, to play the game alone, against another person or create your own level.
 
-<img align="center" width="500" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/1_cinematica.PNG">
+<img width="500" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/1_cinematica.PNG">
 
 <img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/2_start_menu.PNG">
 
