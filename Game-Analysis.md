@@ -8,19 +8,32 @@ Super soukoban is an arcade puzzle game, that consist on using the logic to win 
  
 ## Technical profile
 
-**Processor:** Ricoh 5A22 , based on the 16-bit WDC W65C816 processor.4647
-**CPU:** 65816 16-bit (2.68 / 3.58 Mhz) Picture Processing Unit
-**RAM:** 1 Mbit (128 Kbyte)
-**Video RAM:** 0.5Mb(64 Kbyte)
-**Audio RAM:** 512 Kb (64 KB)46​47​ 
-**Cart Size:** 2Mb - 48Mb
-**Colours:** 32,768 colours, 256 at once
-**Max Resolution:** 512 x 448
-**Sprites:** 128 max sprites at once
-**Max sprite size:** 64 x 64 
+**Processor:** Ricoh 5A22 , based on the 16-bit WDC W65C816 processor.4647.
+
+**CPU:** 65816 16-bit (2.68 / 3.58 Mhz) Picture Processing Unit.
+
+**RAM:** 1 Mbit (128 Kbyte).
+
+**Video RAM:** 0.5Mb(64 Kbyte).
+
+**Audio RAM:** 512 Kb (64 KB)46​47​ .
+
+**Cart Size:** 2Mb - 48Mb.
+
+**Colours:** 32,768 colours, 256 at once.
+
+**Max Resolution:** 512 x 448.
+
+**Sprites:** 128 max sprites at once.
+
+**Max sprite size:** 64 x 64 .
+
 **Video Output:** PAL version outputs RF, RGB and S-Video.
-**Sound:** 8-bit Sony SPC700, 8 channels
+
+**Sound:** 8-bit Sony SPC700, 8 channels.
+
 **Features:** 2 controller ports, Ext. port, Mode 7, DSP chips on certain carts
+
 **Controller Response:** 16 ms
 
 ![motherboard](https://www.fullyretro.com/images/items/96937579-item-main-SNES-REPMOTHB-A-1.jpg) 
