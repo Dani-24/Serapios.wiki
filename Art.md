@@ -1,8 +1,3 @@
-# Index
-* [Concept Art](https://github.com/Dani-24/Serapios/wiki/Art#concept-art)
-* [Sprites](https://github.com/Dani-24/Serapios/wiki/Art#sprites)
-* [Level Art](https://github.com/Dani-24/Serapios/wiki/Art#level-art)
-
 ## Cover page
  
 ![Super Soukoban](https://photos.wowroms.com/emulators-roms-logo/48/29697/420-420/Super+Soukoban+(Japan)-image.jpg)
