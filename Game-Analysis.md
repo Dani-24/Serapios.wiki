@@ -34,6 +34,8 @@ Minigame level of Wakfu(2012),an tactic turn-based MMORPG by [Ankama](https://ww
 
 Video of the level [here](https://www.youtube.com/watch?v=dyKJkbj-PZI&ab_channel=BnKPuyol).
 
-Dungeon on Pokemon
-![hn](https://youtu.be/s8qqo4406sI?t=118)
+Cave on Pokemon Soulsilver & Heartgold(2009), an RPG by [Game Freak](https://www.gamefreak.co.jp/town/30th/en/) 
+
+![pokemon hertgold](https://cdn.discordapp.com/attachments/793873010335416325/818132467802177547/unknown.png)
+(https://youtu.be/s8qqo4406sI?t=118)
 ***
