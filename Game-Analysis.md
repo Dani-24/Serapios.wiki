@@ -24,17 +24,31 @@ The games of the franchise of sokoban is not only developded by Thinking rabbit,
 There is some examples:
 
 * Sokoban (1982), by Thinking rabbit.
+
 Plataform: NEC PC-8801mk2, NEC PC-8001mk2, FM-7, MZ-2000, NEC PC-6001mk2, Toshiba Pasopia 7
 
 <img width="580" height="400" src="http://3.bp.blogspot.com/-HfAsM321_qk/UE468-biGLI/AAAAAAAABNY/TFo1Hyx9CyY/s1600/01_sokoban1982fm-7_level_01.png">
 
 * Power sokoban(1999), by [Atelier Double](https://en.wikipedia.org/wiki/Atelier_Double).
-Plataform:SNES.
+
+Plataform: SNES.
 
 <img width="300" height="500" src="https://www.otakufreaks.com/wp-content/uploads/2019/01/power-soukoban-de-super-nintendo-traducido-al-espanol-castellano.jpg">
 <img width="500" height="300" src="https://cdn.gamephd.com/wp-content/uploads/2018/10/Power-Soukoban-Japan-770x472.jpeg">
 
+
+
+* Everyone's sokoban
+
+Plataform: Nintendo Switch, PS4.
+
+<img width="500" height="300" src="https://www.unbalance.co.jp/ps4/sokoban/src/title_logo.png">
+<img width="450" height="300" src="https://www.unbalance.co.jp/ps4/sokoban/src/shot02.jpg">
+
+
 ### Similar Games
+
+
 There are similar games like Soukoban but also some games has minigames as sokoban or based on it,
 
 per example:
