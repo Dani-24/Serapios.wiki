@@ -26,6 +26,7 @@ This type of puzzle game it was popular on Japan but not much in other countries
 ### Similar Games
 There are similar games like Soukoban but also some games has minigemes as sokoban or based on it.
 per example:
+
 Minigame level of Wakfu(2012),an tactic turn-based MMORPG by Nankama 
 
 ![wakfu](https://cdn.discordapp.com/attachments/793873010335416325/818102416939024384/unknown.png)
