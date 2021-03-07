@@ -17,3 +17,10 @@
 
 
 ## Effects
+
+* Here is the [folder](https://github.com/Dani-24/Serapios/tree/main/Audio/SFX) with the SFX.
+
+### Menu
++ [Sound_1](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Menu1.wav) *When moving on the menu*
++ [Sound_2](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Menu2.wav) *When pressing an option on the menu*
++ [Sound_3](https://github.com/Dani-24/Serapios/blob/main/Audio/SFX/Menu3.wav) *When pressing the pause menu in game*
