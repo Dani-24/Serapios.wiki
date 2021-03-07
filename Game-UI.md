@@ -77,7 +77,9 @@ Super Soukoban HUD is super simplified. That's because it's just a rectangle whe
 
 <img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/UI_MAP.jpg">
 
-There's the scheme of the UI of the game. Starting with the logo and the video presentation of the game you go to the main menu where you can choose to go to the map generator, the multiplayer mode or the individual mode.
+There's the scheme of the UI of the game.
+
+Starting with the logo and the video presentation of the game you go to the main menu where you can choose to go to the map generator, the multiplayer mode or the individual mode.
 
 The Individual mode is the main game where you can choose which level you want to play.
 
