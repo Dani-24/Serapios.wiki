@@ -4,7 +4,7 @@
 
 ## Screenshoots
 
-[Screenshoot 1](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623982-supersoukoban001.png) 
+![Screenshoot 1](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623982-supersoukoban001.png)
 
-[Screenshoot 2](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623983-supersoukoban002.png)
+![Screenshoot 2](https://giantbomb1.cbsistatic.com/uploads/original/2/23093/2623983-supersoukoban002.png)
 
