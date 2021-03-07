@@ -16,7 +16,7 @@
 The game starts with the Pack-In-Video logo (distributor enterprise) and then it follows a cinematic about the lore of the game, 
 where the game tells you why the main characters wants to work and all the related stuff.
 
-Then we see the main menu of Super Soukoban, where the game allows you to choose what do you want to do.
+Then we see the main menu of Super Soukoban, where the game allows you to choose what do you want to do, to play the game alone, against another person or create your own level.
 
 <img align="center" width="500" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/1_cinematica.PNG">
 
