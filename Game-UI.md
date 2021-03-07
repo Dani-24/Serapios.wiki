@@ -3,6 +3,7 @@
   * [Initial Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#initial-screen)
   * [Stage Selection Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#stage-selection-screen)
   * [Ingame Screen](https://github.com/Dani-24/Serapios/wiki/Game-UI#ingame-screen)
+  * [Menus](https://github.com/Dani-24/Serapios/wiki/Game-UI#menus)
 
 * [HUD](https://github.com/Dani-24/Serapios/wiki/Game-UI#hud)
 * [UI Scheme](https://github.com/Dani-24/Serapios/wiki/Game-UI#ui-scheme)
@@ -43,13 +44,18 @@ Then, once you have the stage selected, you can start playing the game and solve
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/4_1.png">
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/Screenshots/Win_Screen.JPG">
 
+## Menus
+
+
+<img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD2.png">
+<img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD3.png">
+
 ## HUD
+
 <img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD1.png">
 
 Super Soukoban HUD is super simple. That's because it's just a rectangle where you are allowed to see which stage you are playing, how many steps have you done and how many steps you can do at this stage.
 
-<img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD2.png">
-<img width="400" height="400" src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/HUD3.png">
 
 ## UI Scheme
 <img src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/10_UI_MAP.jpg">
