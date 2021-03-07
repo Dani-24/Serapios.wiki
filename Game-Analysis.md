@@ -9,7 +9,7 @@ Super soukoban is an arcade puzzle game, that consist on using the logic to win 
 ## Technical profile
 
 ## History of the game
-The game was created by the studio "Thinking Rabbit" for SNES(Super Nintendo Entertainment System) published by Pack-in-video co.,Ltd on 1993. But the original game was released in 1982 for personal computer. 
+The game was created by the studio Thinking Rabbit for SNES(Super Nintendo Entertainment System) published by Pack-in-video co.,Ltd on 1993. But the original game was released in 1982 for personal computer. 
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/ca/thumb/6/68/Thinking_rabbit_logo.png/140px-Thinking_rabbit_logo.png">
@@ -28,7 +28,7 @@ There are similar games like Soukoban but also some games has minigames as sokob
 
 per example:
 
-* Minigame level of Wakfu(2012),an tactic turn-based [MMORPG](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) by [Ankama](https://www.ankama.com/en)
+* Minigame level of Wakfu(2012),an tactic turn-based [MMORPG](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) by [Ankama](https://www.ankama.com/en).
 
 Minigame on you need to move the boxes over the lighted squares to win each level.
 
@@ -38,13 +38,13 @@ Oficiial website [here](https://www.wakfu.com/es/prehome).
 
 Video of the level [here](https://www.youtube.com/watch?v=dyKJkbj-PZI&ab_channel=BnKPuyol).
 
-* Cave on Pokemon Soulsilver & Heartgold(2009), an [RPG](https://es.wikipedia.org/wiki/Videojuego_de_rol) by [Game Freak](https://www.gamefreak.co.jp/town/30th/en/) 
+* Cave on Pokemon Soulsilver & Heartgold(2009), an [RPG](https://es.wikipedia.org/wiki/Videojuego_de_rol) by [Game Freak](https://www.gamefreak.co.jp/town/30th/en/).
 
 Quest of a NPC in which you need to move all the rocks in each hole to complete it.
 
 ![pokemon hertgold](https://cdn.discordapp.com/attachments/793873010335416325/818132467802177547/unknown.png)
 
-Oficial website of pokemon [here](https://www.pokemon.com/es/)
+Oficial website of pokemon [here](https://www.pokemon.com/es/).
 
 Video of the level [here](https://www.youtube.com/watch?v=erqrS-e-piA&ab_channel=Hawlo).
 
