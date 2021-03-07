@@ -28,7 +28,8 @@ Then we see the main menu of Super Soukoban, where the game allows you to choose
 <p align="center">
 <img  src="https://github.com/Dani-24/Serapios/blob/main/Images/game_UI/3_1selectlvl.PNG">
 </p>
-Ah perf
+
+At the stage selection screen the game allows you to choose among 50 stages for each 5 levels of difficulty.
 
 ### Ingame screen
 
