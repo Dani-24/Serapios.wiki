@@ -9,14 +9,23 @@ Super soukoban is an arcade puzzle game, that consist on using the logic to win 
 ## Technical profile
 
 CPU	65816 16-bit (2.68 / 3.58 Mhz) Picture Processing Unit
+
 System RAM	1Mb
+
 Video RAM	0.5Mb
+
 Cart Size	2Mb - 48Mb
+
 Max Resolution	512 x 448
+
 Colours	32,768 colours, 256 at once
+
 Sprites	128 max sprites at once, 64 x 64 max sprite size
+
 Video Output	PAL version outputs RF, RGB and S-Video.
+
 Sound	8-bit Sony SPC700, 8 channels
+
 Features	2 controller ports, Ext. port, Mode 7, DSP chips on certain carts
 
 
