@@ -55,7 +55,7 @@ The checkpoints in this game are the levels, passing a level is a checkpoint, so
 
 in the first level there are three boxes, three sphears, one per each box and a limit of 90 steps
 
-| Comando | Description |
+| Sprites | Description |
 | --- | --- |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
@@ -67,7 +67,7 @@ in the first level there are three boxes, three sphears, one per each box and a 
 
 in the second level there are three boxes, three sphears, one per each box and a limit of 120 steps
 
-| Comando | Description |
+| Sprites | Description |
 | --- | --- |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
@@ -79,7 +79,7 @@ in the second level there are three boxes, three sphears, one per each box and a
 
 in the third level there are five boxes, five sphears, one per each box and a limit of 50 steps
 
-| Comando | Description |
+| Sprites | Description |
 | --- | --- |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
@@ -91,7 +91,7 @@ in the third level there are five boxes, five sphears, one per each box and a li
 
 in the fourth level there are four boxes, four sphears, one per each box and a limit of 140 steps
 
-| Comando | Description |
+| Sprites | Description |
 | --- | --- |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
@@ -103,7 +103,7 @@ in the fourth level there are four boxes, four sphears, one per each box and a l
 
 in the fifth level there are three boxes, three sphears, one per each box and a limit of 65 steps
 
-| Comando | Description |
+| Sprites | Description |
 | --- | --- |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818146627713892403/gif-box2.gif"> | The box is like the piece of the puzzle, which can move pulled by the character and change it color as we can see when is pulled above a sphere. |
 | <img width="50" height="50" src="https://cdn.discordapp.com/attachments/818140279147724820/818150783395692574/esfera.png"> | The only thing that the spheres do is disapearing when a box is pulled above it|
