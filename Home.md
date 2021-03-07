@@ -2,17 +2,18 @@
 
 # Game in development: Super Soukoban (1993)
 
-![imagen del juego](http://www.emulanium.com/images/snes/Super%20Soukoban.png)
 
+<img align="left" width="200" height="200" src="http://www.emulanium.com/images/snes/Super%20Soukoban.png">
 
-## Serapios members:
+   ## Serapios members:
 
-* Dani Toledo Rodríguez 
-* Xavier López Martín
-* Laia Pachón Pérez
-* 
-* 
+    * Dani Toledo Rodríguez 
+    * Xavier López Martín
+    * Laia Pachón Pérez
+    * 
+    * 
 
+***
 
 ## Super Soukoban
 
