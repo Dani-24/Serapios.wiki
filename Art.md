@@ -4,7 +4,7 @@
 
 ### Art
 
-* Backgrounds (fondos del juego)
+Backgrounds (fondos del juego)
 
 * Level 1 (sprites de elementos que pertenecen al nivel)
 
