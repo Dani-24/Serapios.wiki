@@ -4,11 +4,14 @@
 
 ## Genre
 
-Super soukoban is an arcade puzzle game, that consist on using the logic to win the level, you need to move all boxes aroud the map on especific points with limited steps on each level.  
+Super soukoban is an arcade puzzle game, that consist on using the logic to win the level, you need to move all boxes aroud the map on especific points with limited steps on each level. 
  
+## Technical profile
+
 ## History of the game
-The game was created by the studio "Thinking Rabbit" for SNES(Super Nintendo Entertainment System) published by Pack-in-video co.,Ltd on 1993. But the original game was released in 1982 for personal computer. Soukoban(1982)[popner enlace] was the first game of the franchise Sokoban, since the first game a lot of diferents games with diferents names and combining the mecanics with others genres, eemrgin games like Power Soukoban[poner enlace] published by Nintendo on you are a Demon guy that fight against monsters while movings rocks into holes to win the level in a dungeon, 
- 
+The game was created by the studio "Thinking Rabbit" for SNES(Super Nintendo Entertainment System) published by Pack-in-video co.,Ltd on 1993. But the original game was released in 1982 for personal computer.Then,on 1986 the studio was merged with the developer Square or Squaresoft[poner enlace](known ), . Soukoban(1982)[popner enlace] was the first game of the franchise Sokoban[PONER ENLACE], since the first game a lot of diferents games with diferents names and combining the mechanics with others genres, eemrgin games like Power Soukoban(1999)[poner enlace] published by Nintendo on you are a Demon guy that fight against monsters while movings rocks into holes to win the level in a dungeon. 
+
+This type of game it was popular on Japan but not much in other countries. Since they published their first games in 1982 they have continued to create games for each new console or computer until today that we can find it even on mobile phones, PS4, Nintendo switch, PC, etc. 
 
 ### 
 
