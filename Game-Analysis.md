@@ -12,7 +12,7 @@ Super soukoban is an arcade puzzle game, that consist on using the logic to win 
 The game was created by the studio Thinking Rabbit for SNES(Super Nintendo Entertainment System) published by Pack-in-video co.,Ltd on 1993. But the original game was released in 1982 for personal computer. 
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/ca/thumb/6/68/Thinking_rabbit_logo.png/140px-Thinking_rabbit_logo.png">
+  <img width="400" height="200" height="200" src="https://upload.wikimedia.org/wikipedia/ca/thumb/6/68/Thinking_rabbit_logo.png/140px-Thinking_rabbit_logo.png">
 </p>
 
 Thinking Rabit is an software game developer that was founded on 1982 releasing as a first game Soukoban(1982)[popner enlace] and was the first game of the franchise Sokoban[PONER ENLACE].Then,on 1986 the studio was merged with the developer Square or Squaresoft[poner enlace](later known for developing games like final fantasy, chrono trigger, vagrant story...). Since the first game a lot of diferents games with diferents names and combining the mechanics with others genres, emergin games like Power Soukoban(1999)[poner enlace] published by Nintendo on you are a Demon guy that fight against monsters while movings rocks into holes to win the level in a dungeon. 
@@ -39,7 +39,7 @@ per example:
 
 Minigame on you need to move the boxes over the lighted squares to win each level.
 
-<img width="860" height="500" src="https://cdn.discordapp.com/attachments/793873010335416325/818102416939024384/unknown.png">
+<img width="640" height="400" src="https://cdn.discordapp.com/attachments/793873010335416325/818102416939024384/unknown.png">
 
 Oficiial website [here](https://www.wakfu.com/es/prehome).
 
@@ -49,7 +49,7 @@ Video of the level [here](https://www.youtube.com/watch?v=dyKJkbj-PZI&ab_channel
 
 Quest of a NPC in which you need to move all the rocks in each hole to complete it.
 
-![pokemon hertgold](https://cdn.discordapp.com/attachments/793873010335416325/818132467802177547/unknown.png)
+<img width="640" height="400" src="https://cdn.discordapp.com/attachments/793873010335416325/818132467802177547/unknown.png">
 
 Oficial website of pokemon [here](https://www.pokemon.com/es/).
 
