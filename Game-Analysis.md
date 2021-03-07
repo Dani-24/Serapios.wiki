@@ -19,9 +19,16 @@ Thinking Rabit is an software game developer that was founded on 1982 releasing 
 
 This type of puzzle game it was popular on Japan but not much in other countries. Since they published their first games in 1982 they have continued to create games for each new console or computer until today that we can find it even on mobile phones, PS4, Nintendo switch, PC, etc. 
 
-
 ### Soukoban games Family
-(explicar juegos de la familia soukoban)
+The games of the franchise of sokoban is not only developded by Thinking rabbit, over the years, different studios developed games under the name of sokoban, like Nintendo or Square enix among others.
+There is some examples:
+
+* Sokoban (1982), by Thinking rabbit.
+Plataform: NEC PC-8801mk2, NEC PC-8001mk2, FM-7, MZ-2000, NEC PC-6001mk2, Toshiba Pasopia 7
+
+![sokoban](http://3.bp.blogspot.com/-HfAsM321_qk/UE468-biGLI/AAAAAAAABNY/TFo1Hyx9CyY/s1600/01_sokoban1982fm-7_level_01.png)
+
+
 
 ### Similar Games
 There are similar games like Soukoban but also some games has minigames as sokoban or based on it,
