@@ -1,4 +1,6 @@
-### Welcome to the Serapios wiki!
+#SERAPIOS
+<img align="left" width="200" height="200" src="https://cdn.discordapp.com/attachments/818140279147724820/835096871692533771/serapios_logo.png">
+Serapios logo
 
 # Game in development: Super Soukoban (1993)
 
