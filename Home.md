@@ -1,16 +1,6 @@
 # SERAPIOS PROJECT 1: SUPER SOUKOBAN
 
-
-<img align="left" width="500" height="500" src="https://cdn.discordapp.com/attachments/818140279147724820/835096871692533771/serapios_logo.png"> 
-
-
-
-
-
-
-
-
-
+## <img align="left" width="500" height="500" src="https://cdn.discordapp.com/attachments/818140279147724820/835096871692533771/serapios_logo.png"> 
 
 
 Serapios logo
