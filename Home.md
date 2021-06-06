@@ -4,7 +4,7 @@
  
 <img width="500" height="500" src="https://cdn.discordapp.com/attachments/818140279147724820/835096871692533771/serapios_logo.png">
 <br>
-*Serapios logo*
+Serapios logo
 <br><br>
 </p>
 
