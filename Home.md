@@ -1,11 +1,16 @@
 # SERAPIOS PROJECT 1: SUPER SOUKOBAN
 
+<p align="center">
+ 
 <img width="500" height="500" src="https://cdn.discordapp.com/attachments/818140279147724820/835096871692533771/serapios_logo.png">
+<br>
+*Serapios logo*
+<br><br>
+</p>
 
-Serapios logo
+
 
 # Game in development: Super Soukoban (1993)
-
 
 <img align="left" width="200" height="200" src="http://www.emulanium.com/images/snes/Super%20Soukoban.png">
 
@@ -16,7 +21,6 @@ Serapios logo
    * [Laia Pachón Pérez](https://github.com/laiapachon)
    * [Adrian Ramirez Perez](https://github.com/AdriRamirez)
    * [Miguel Rodríguez Torrente](https://github.com/Bankaster)
-
 
 ***
 
